@@ -9,7 +9,7 @@ require __DIR__.'/_autoload.php';
 $signatureUtils = new SignatureUtils();
 $signatureUtils->extend($configurationExtension);
 
-// 待待签名数据
+// 待签名数据
 $data = [
     'foo' => 'bar',
 ];

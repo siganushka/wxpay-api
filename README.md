@@ -21,7 +21,7 @@ $ composer require siganushka/wxpay-api
 | example/refund.php | 微信支付退款 |
 | example/transfer.php | 微信支付付款到零钱 |
 | example/parameter_utils.php | 生成微信支付参数 |
-| example/signature_uitls.php | 生成、验证支付签名 |
+| example/signature_utils.php | 生成、验证支付签名 |
 | example/notify.php | 微信支付异步通知 |
 
 ### 框架集成
